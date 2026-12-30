@@ -1,0 +1,3 @@
+Copyright 2026 Aaron Watson, to the extent permitted by applicable law.
+
+Permission is granted to copy and adapt the synthetic fixtures, accompanying local report examples and explanatory documentation in this repository for testing and learning, provided this notice is retained. These examples are provided as-is, without warranty to the extent permitted by law. This permission does not grant any right in the proprietary ReleaseCheck Contract or DataLossCheck Actor engines, service access, trademarks, or payment entitlements. Use of the hosted Actors remains subject to their applicable terms.
