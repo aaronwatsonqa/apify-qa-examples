@@ -1,0 +1,8 @@
+{
+  "mode": "compare",
+  "authorized": true,
+  "syntheticOnly": true,
+  "before": "{\"orders\": [{\"id\": \"A\", \"currency\": \"CAD\", \"cents\": 98750}, {\"id\": \"B\", \"currency\": \"CAD\", \"cents\": 12500}], \"items\": [{\"id\": \"i1\", \"orderId\": \"A\"}, {\"id\": \"i2\", \"orderId\": \"B\"}]}",
+  "after": "{\"orders\":[{\"id\":\"A\",\"currency\":\"CAD\",\"cents\":98751},{\"id\":\"B\",\"currency\":\"CAD\",\"cents\":12500}],\"items\":[{\"id\":\"i1\",\"orderId\":\"A\"},{\"id\":\"i2\",\"orderId\":\"B\"}]}",
+  "contract": "{\"collections\": {\"orders\": {\"key\": [\"id\"]}, \"items\": {\"key\": [\"id\"]}}, \"relationships\": [{\"from\": \"items\", \"fields\": [\"orderId\"], \"to\": \"orders\"}], \"totals\": [{\"collection\": \"orders\", \"field\": \"cents\", \"groupBy\": [\"currency\"]}]}"
+}

@@ -1,0 +1,72 @@
+{
+  "version": "0.1.1",
+  "mode": "compare",
+  "status": "FAIL",
+  "complete": true,
+  "findings": [
+    {
+      "code": "VALUE_OR_TYPE_DRIFT",
+      "collection": "orders",
+      "record": "[[\"string\", \"A\"]]",
+      "field": "cents",
+      "side": ""
+    },
+    {
+      "code": "TOTAL_DRIFT",
+      "collection": "orders",
+      "record": "[[\"string\", \"CAD\"]]",
+      "field": "cents",
+      "side": ""
+    }
+  ],
+  "findingCount": 2,
+  "collections": [
+    {
+      "name": "items",
+      "beforeCount": 2,
+      "afterCount": 2,
+      "matchedUnique": 2,
+      "ignoredFields": [],
+      "renamedFields": {}
+    },
+    {
+      "name": "orders",
+      "beforeCount": 2,
+      "afterCount": 2,
+      "matchedUnique": 2,
+      "ignoredFields": [],
+      "renamedFields": {}
+    }
+  ],
+  "totals": [
+    {
+      "collection": "orders",
+      "field": "cents",
+      "group": "[[\"string\", \"CAD\"]]",
+      "before": "111250",
+      "after": "111251"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "items",
+      "to": "orders",
+      "fields": [
+        "orderId"
+      ],
+      "orphanCounts": {
+        "before": 0,
+        "after": 0
+      }
+    }
+  ],
+  "evidence": {
+    "beforeSha256": "058d6f8f56b74515e68e2844f6e6235f9fc9eff6f190f5ce6c8d651c0afd3138",
+    "afterSha256": "79a9b4f082701e7a5330b25183ef3102868a09f7fde3aa169b504e9f3c8e88c0",
+    "contractSha256": "6b27d8d21a8ad0e5c20595c2632e0dbc72db9772815f5163312506628531bfaf"
+  },
+  "limitations": [
+    "Synthetic snapshots only; not a live database migration or restore.",
+    "Only the declared collections, key mappings and relationships are checked. No database access, URLs or scripts."
+  ]
+}
