@@ -1,0 +1,36 @@
+{
+  "mode": "contract_payload",
+  "format": "json",
+  "authorized": true,
+  "syntheticOnly": true,
+  "payload": "{\"quote\":{\"cost\":790.00,\"total\":987.51,\"perPassenger\":24.69,\"currency\":\"CAD\"}}",
+  "checks": [
+    {
+      "id": "cost",
+      "action": "json_number",
+      "pointer": "/quote/cost",
+      "expected": "790.00",
+      "tolerance": "0"
+    },
+    {
+      "id": "total",
+      "action": "json_number",
+      "pointer": "/quote/total",
+      "expected": "987.50",
+      "tolerance": "0"
+    },
+    {
+      "id": "per-passenger",
+      "action": "json_number",
+      "pointer": "/quote/perPassenger",
+      "expected": "24.69",
+      "tolerance": "0"
+    },
+    {
+      "id": "currency",
+      "action": "json_value",
+      "pointer": "/quote/currency",
+      "expected": "CAD"
+    }
+  ]
+}

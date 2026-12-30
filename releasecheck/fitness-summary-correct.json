@@ -1,0 +1,37 @@
+{
+  "mode": "contract_payload",
+  "format": "json",
+  "authorized": true,
+  "syntheticOnly": true,
+  "payload": "{\"workout\":{\"sets\":9,\"reps\":94,\"volumeLb\":4860},\"nutrition\":{\"proteinG\":165}}",
+  "checks": [
+    {
+      "id": "sets",
+      "action": "json_number",
+      "pointer": "/workout/sets",
+      "expected": "9",
+      "tolerance": "0"
+    },
+    {
+      "id": "reps",
+      "action": "json_number",
+      "pointer": "/workout/reps",
+      "expected": "94",
+      "tolerance": "0"
+    },
+    {
+      "id": "volume",
+      "action": "json_number",
+      "pointer": "/workout/volumeLb",
+      "expected": "4860",
+      "tolerance": "0"
+    },
+    {
+      "id": "protein",
+      "action": "json_number",
+      "pointer": "/nutrition/proteinG",
+      "expected": "165",
+      "tolerance": "0"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "version": "0.3.0",
+  "runAt": "2026-12-29T20:21:37.503495+00:00",
+  "mode": "contract_payload",
+  "synthetic": true,
+  "format": "json",
+  "liveSiteTested": false,
+  "liveRuntimeNetworkTested": false,
+  "viewports": [],
+  "limitations": [
+    "Inert inspection of user-provided synthetic HTML/JSON text only. No URL fetch, browser, scripts, linked assets, authenticated data or production actions.",
+    "Report outputs omit raw response bodies and fetched strings (text represented by length and hash). Submitted payloads and assertion values may remain in Apify run INPUT storage; never submit passwords or personal data. No full security, accessibility, or functional audit implied."
+  ],
+  "evidenceFiles": [],
+  "payloadEvidence": {
+    "bytes": 102,
+    "sha256": "ba8cc87c1047459c87096a14de7f2be46914fefcb025c4420b632702b33323d0"
+  },
+  "status": "FAIL",
+  "complete": true,
+  "counts": {
+    "PASS": 4,
+    "FAIL": 1,
+    "NOT_TESTED": 0
+  },
+  "steps": [
+    {
+      "viewport": 0,
+      "id": "subtotal",
+      "action": "json_number",
+      "selector": "/cart/subtotalCents",
+      "status": "PASS",
+      "expected": "10000",
+      "actual": "10000",
+      "message": null,
+      "durationMs": 0
+    },
+    {
+      "viewport": 0,
+      "id": "discount",
+      "action": "json_number",
+      "selector": "/cart/discountCents",
+      "status": "PASS",
+      "expected": "500",
+      "actual": "500",
+      "message": null,
+      "durationMs": 0
+    },
+    {
+      "viewport": 0,
+      "id": "tax",
+      "action": "json_number",
+      "selector": "/cart/taxCents",
+      "status": "PASS",
+      "expected": "475",
+      "actual": "475",
+      "message": null,
+      "durationMs": 0
+    },
+    {
+      "viewport": 0,
+      "id": "total",
+      "action": "json_number",
+      "selector": "/cart/totalCents",
+      "status": "FAIL",
+      "expected": "9975",
+      "actual": "9976",
+      "message": "Observed source does not meet assertion.",
+      "durationMs": 0
+    },
+    {
+      "viewport": 0,
+      "id": "currency",
+      "action": "json_value",
+      "selector": "/cart/currency",
+      "status": "PASS",
+      "expected": "CAD",
+      "actual": {
+        "textLength": 3,
+        "sha256": "b2c48022f83bafa76feb835a87049b428cec6340646dd277d86b6fb47d5baa94"
+      },
+      "message": null,
+      "durationMs": 0
+    }
+  ],
+  "durationSeconds": 0.0
+}

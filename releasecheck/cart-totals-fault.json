@@ -1,0 +1,43 @@
+{
+  "mode": "contract_payload",
+  "format": "json",
+  "authorized": true,
+  "syntheticOnly": true,
+  "payload": "{\"cart\":{\"subtotalCents\":10000,\"discountCents\":500,\"taxCents\":475,\"totalCents\":9976,\"currency\":\"CAD\"}}",
+  "checks": [
+    {
+      "id": "subtotal",
+      "action": "json_number",
+      "pointer": "/cart/subtotalCents",
+      "expected": "10000",
+      "tolerance": "0"
+    },
+    {
+      "id": "discount",
+      "action": "json_number",
+      "pointer": "/cart/discountCents",
+      "expected": "500",
+      "tolerance": "0"
+    },
+    {
+      "id": "tax",
+      "action": "json_number",
+      "pointer": "/cart/taxCents",
+      "expected": "475",
+      "tolerance": "0"
+    },
+    {
+      "id": "total",
+      "action": "json_number",
+      "pointer": "/cart/totalCents",
+      "expected": "9975",
+      "tolerance": "0"
+    },
+    {
+      "id": "currency",
+      "action": "json_value",
+      "pointer": "/cart/currency",
+      "expected": "CAD"
+    }
+  ]
+}
